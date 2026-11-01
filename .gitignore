@@ -1,0 +1,10 @@
+# Hassas Bilgiler ve Çevre Dosyaları
+.env
+data/
+__pycache__/
+venv/
+env/
+.venv/
+.vscode/
+.idea/
+node_modules/
